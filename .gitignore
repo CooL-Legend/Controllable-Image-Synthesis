@@ -1,0 +1,20 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# OS metadata
+.DS_Store
+
+# Training data (~25,500 images)
+data/
+
+# Training outputs (checkpoints, samples, logs)
+output/
+
+# Generated images
+Generated Image.png
+*.png
+
+# Error logs
+error_log.txt
