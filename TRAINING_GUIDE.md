@@ -126,7 +126,14 @@ This extracts Canny edges from each shoe image. You can adjust the thresholds in
 ### Step 0: Install Dependencies
 
 ```bash
-pip install -r requirements.txt
+# Create the conda environment from scratch
+conda env create -f environment.yml
+
+# Or update an existing environment
+conda env update -f environment.yml --prune
+
+# Activate it
+conda activate diff-dev
 ```
 
 ### Step 1: Quick Test (Verify Everything Works)
@@ -380,7 +387,7 @@ Controllable Image Synthesis/
 ├── controlnet_app.py               # Sketch-to-shoe Gradio app (new)
 ├── simple_app.py                   # CLI text-to-image test
 ├── train.py                        # Main training script (new)
-├── requirements.txt                # Dependencies (new)
+├── environment.yml                 # Conda environment (new)
 ├── TRAINING_GUIDE.md               # This guide (new)
 │
 ├── config/
